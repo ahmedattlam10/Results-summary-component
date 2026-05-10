@@ -12,7 +12,7 @@
     --bg-page-color: hsl(221, 100%, 96%);
     --bg-right-part-color:  hsl(0, 0%, 100%);
     --summary-color: hsl(224, 30%, 27%);
-    --Light-lavender: hsl(241, 100%, 89%);
+    --light-lavender: hsl(241, 100%, 89%);
     --reaction-color: hsl(0, 100%, 67%);
     --memory-color: hsl(39, 100%, 56%);
     --verbal-color: hsl(166, 100%, 37%);
@@ -66,7 +66,7 @@ body{
 }
 
 .result-card-title{
-    color: var(--Light-lavender);
+    color: var(--light-lavender);
     font-size: 1.2rem;
     font-weight: var(--fw-medium);
     margin-top: 0;
@@ -95,7 +95,7 @@ body{
 }
 
 .result-card-total{
-    color: hsl(241, 100%, 89%, 0.5);
+    color: hsla(241, 100%, 89%, 0.55);
     font-weight: var(--fw-medium);
     font-size: 0.75rem;
 }
@@ -107,7 +107,7 @@ body{
 }
 
 .result-card-description{
-    color: var(--Light-lavender);
+    color: var(--light-lavender);
     font-size: var(--fs-p);
     font-weight: var(--fw-medium);
     padding: 0 1.25rem;
