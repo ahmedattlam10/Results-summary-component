@@ -192,15 +192,17 @@ body{
     margin-bottom: 2rem;
     cursor: pointer;
     border: none;
-    transition: 0.3s;
+    transition: background-color 0.3s, transform 0.2s;
 }
 
 .card-button:hover, .card-button:focus{
     background-color: var(--bg-left-part-bottom-color);
+    transform: translateY(-3px);
 }
 
 .card-button:focus-visible{
     background-color: var(--bg-left-part-bottom-color);
+    transform: translateY(-3px);
     outline: 2px solid var(--summary-color);
     outline-offset: 3px;
 }
