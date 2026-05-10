@@ -1,0 +1,221 @@
+*{
+    box-sizing: border-box;
+}
+
+:root{
+    --fs-p: 1.125rem;
+
+    --fw-medium:500;
+    --fw-bold:700;
+    --fw-bolder:800;
+
+    --bg-page-color: hsl(221, 100%, 96%);
+    --bg-right-part-color:  hsl(0, 0%, 100%);
+    --summary-color: hsl(224, 30%, 27%);
+    --Light-lavender: hsl(241, 100%, 89%);
+    --reaction-color: hsl(0, 100%, 67%);
+    --memory-color: hsl(39, 100%, 56%);
+    --verbal-color: hsl(166, 100%, 37%);
+    --visual-color: hsl(234, 85%, 45%);
+    --bg-left-part-top-color: hsl(252, 100%, 67%);
+    --bg-left-part-bottom-color: hsl(241, 81%, 54%);
+    --circle-top-color: hsla(256, 72%, 46%, 1);
+    --circle-bottom-color: hsla(241, 72%, 46%, 0);
+
+    --ff: "Hanken Grotesk", sans-serif;
+
+    --br: 1.25rem;
+}
+
+body{
+    background-color: var(--bg-page-color);
+    font-family: var(--ff);
+    margin: 0;
+}
+
+.page{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    width: 100%;
+    border-radius: var(--br);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-right-part-color);
+    box-shadow: 0 1.5rem 3rem hsla(224, 30%, 27%, 0.12);}
+
+.card .result-card-score{
+    background: linear-gradient(
+        to bottom,
+        var(--bg-left-part-top-color),
+        var(--bg-left-part-bottom-color)
+    );
+
+    border-radius: var(--br);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 1.5rem;
+}
+
+.result-card-title{
+    color: var(--Light-lavender);
+    font-size: 1.2rem;
+    font-weight: var(--fw-medium);
+    margin-top: 0;
+}
+
+.result-card-circle{
+    width: 9rem;
+    height: 9rem;
+    border-radius: 50%;
+    margin: -1rem 0;
+    background: linear-gradient(
+        to bottom,
+        var(--circle-top-color),
+        var(--circle-bottom-color)
+    );
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.result-card-final-score{
+    color: var(--bg-right-part-color);
+    font-weight: var(--fw-bolder);
+    font-size: 3rem;
+}
+
+.result-card-total{
+    color: hsl(241, 100%, 89%, 0.5);
+    font-weight: var(--fw-medium);
+    font-size: 0.75rem;
+}
+
+.result-card-status{
+    color: var(--bg-right-part-color);
+    font-weight: var(--fw-bold);
+    font-size: 1.4rem;
+}
+
+.result-card-description{
+    color: var(--Light-lavender);
+    font-size: var(--fs-p);
+    font-weight: var(--fw-medium);
+    padding: 0 1.25rem;
+}
+
+.summary-title{
+    padding: 0 0 0 2.0625rem;
+    margin-bottom: 1.5rem;
+    margin-top: 2rem;
+    color: var(--summary-color);
+    font-weight: var(--fw-bolder);
+}
+
+.scores{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.scores > *{
+    width: 80%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 0.5rem;
+    border-radius: 1rem;
+}
+
+.reaction-item{
+    background-color: hsla(0, 100%, 67%, 0.1);
+}
+.memory-item{
+    background-color: hsla(39, 100%, 56%, 0.1);
+}
+.verbal-item{
+    background-color: hsla(166, 100%, 37%, 0.1);
+}
+.visual-item{
+    background-color: hsla(234, 85%, 45%, 0.1);
+}
+
+.scores > div > div{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: var(--fw-bold);
+}
+
+.reaction{
+    color: var(--reaction-color);
+}
+.memory{
+    color: var(--memory-color);
+}
+.verbal{
+    color: var(--verbal-color);
+}
+.visual{
+    color: var(--visual-color);
+}
+
+.scores > div > p > strong{
+    color: var(--summary-color);
+    font-weight: var(--fw-bold);
+} 
+
+.scores > div > p >span{
+    color: hsla(224, 30%, 27%, 0.5);
+    font-weight: var(--fw-bold);
+}
+
+.card-button{
+    background-color: var(--summary-color);
+    color: var(--bg-right-part-color);
+    height: 2.8rem;
+    font-weight: var(--fw-bold);
+    justify-content: center;
+    border-radius: 2rem;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+}
+
+.card-button:hover, .card-button:focus{
+    background-color: var(--bg-left-part-bottom-color);
+}
+
+.card-button:focus-visible{
+    background-color: var(--bg-left-part-bottom-color);
+    outline: 2px solid var(--summary-color);
+    outline-offset: 3px;
+}
+
+
+@media (min-width: 768px){
+    .card{
+        max-width: 36rem;
+        flex-direction: row;
+    }
+    .result-card-score, .result-card-summary{
+        flex: 1;
+    } 
+}
+
+
+.attribution { font-size: 0.6875rem; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
